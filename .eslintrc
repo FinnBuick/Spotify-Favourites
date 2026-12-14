@@ -1,20 +1,3 @@
 {
-    "env": {
-        "browser": true,
-        "node": true
-    },
-
-    "globals": {
-        "React": true
-    },
-
-    "ecmaFeatures": {
-        "jsx": true
-    },
-
-    "plugins": [
-        "react"
-    ],
-
-    "parser": "babel-eslint"
+  "extends": ["react-app"]
 }
